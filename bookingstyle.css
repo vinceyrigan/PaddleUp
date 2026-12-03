@@ -1,0 +1,12 @@
+/* Booking summary and receipt. Uses courtsstyle.css for header, panel and buttons. */
+.receipt { max-width: 680px; }
+.book-note { margin-top: 10px; font-size: 15px; color: #4a6350; }
+.book-list { display: grid; grid-template-columns: 110px 1fr; gap: 12px 18px; margin-top: 22px; }
+.book-list dt { font-weight: 600; font-size: 14px; }
+.book-list dd { font-size: 15px; }
+.book-list small { color: #4a6350; }
+.book-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 26px; }
+.book-actions .hero-btn.sm { margin-top: 0; }
+button.hero-btn { border: 0; cursor: pointer; }
+a.btn.sm { display: inline-block; text-decoration: none; }
+@media (max-width: 600px) { .book-list { grid-template-columns: 1fr; gap: 4px; } .book-list dd { margin-bottom: 10px; } }
